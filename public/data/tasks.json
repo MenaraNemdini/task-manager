@@ -1,0 +1,12 @@
+[
+    {"id":1, "title":"Finish ML assignments", "description": "complete the assignment", "status": "in progress", "priority": "high", "dueDate": "2026-12-01" },
+    {"id":2, "title":"study OOP", "description": "finish upto  lecture 5", "status": "to do", "priority": "high", "dueDate": "2026-12-03" },
+    {"id":3, "title":"Learn React ", "description": "do the tutorials ", "status": "in progress", "priority": "high", "dueDate": "2026-12-04" },
+    {"id":4, "title":"Weekly catchup", "description": "go through every module", "status": "in progress", "priority": "high", "dueDate": "2026-12-05" },
+    {"id":5, "title":"Do cardio", "description": "maintain your health", "status": "to-do", "priority": "medium", "dueDate": "2026-12-05" },
+    {"id":6, "title":"submit  OOP coursework", "description": "complete the assignment", "status": "in progress", "priority": "high", "dueDate": "2026-12-06" },
+    {"id":7, "title":"Tidy my studytable", "description": "clear up cables", "status": "to-do", "priority": "low", "dueDate": "2026-12-06" },
+    {"id":8, "title":"Database coursework", "description": "complete the assignment", "status": "in progress", "priority": "high", "dueDate": "2026-12-12" },
+    {"id":10, "title":"Plan the Christmas party", "description": "plan the friend's Christmas party", "status": "to-do", "priority": "medium", "dueDate": "2026-12-18" },
+
+]
