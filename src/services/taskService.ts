@@ -17,3 +17,13 @@ export async function getTasks(): Promise<Task[]> {
   const data: Task[] = await response.json();
   return data;
 }
+
+export async function getTaskById(id:number):Promise <Task> {
+  const tasks= await getTasks(); //reuse getTasks so the JSON path stays in one place
+  const task= tasks.find((t)=>t.id === id);
+
+  if(!task){
+    throw new Error ("That task does not exist");
+  }
+  return task;
+}
