@@ -4,6 +4,7 @@ import { getTasks } from "../services/taskService";
 import Spinner from "../components/Spinner";
 import ErrorMessage from "../components/ErrorMessage";
 import EmptyState from "../components/EmptyState";
+import { Link } from "react-router-dom";
 
 function TasksPage() {
   const [tasks, setTasks] = useState<Task[]>([]);
@@ -32,7 +33,7 @@ function TasksPage() {
       <ul>
         {tasks.map((task) => (
           <li key={task.id}>
-            {task.title} - {task.status} ({task.priority})
+             <Link to={`/tasks/${task.id}`}></Link>{task.title} - {task.status} ({task.priority})
           </li>
         ))}
       </ul>
