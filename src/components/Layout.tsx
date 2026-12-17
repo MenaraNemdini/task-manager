@@ -6,6 +6,7 @@ function Layout(){
         <header>
             <nav aria-label= "Main navigation">
                 <NavLink to = "/">My Tasks</NavLink>
+                <NavLink to="/tasks/new">Add task</NavLink>
             </nav>
         </header>
 

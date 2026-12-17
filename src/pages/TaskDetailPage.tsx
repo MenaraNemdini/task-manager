@@ -31,7 +31,8 @@ function TaskDetailPage(){
             <p>Status: {task.status}</p>
             <p>Priority: {task.priority}</p>
             <p>Due: {task.dueDate}</p>
-            <Link to= "/">Back to tasks</Link>
+            <Link to={`/tasks/${task.id}/edit`}>Edit task</Link>{" "}
+            <Link to="/">Back to tasks</Link>
         </section>
     );
 }
