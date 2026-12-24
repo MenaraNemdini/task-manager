@@ -12,24 +12,42 @@ function TaskCard({ task, onDelete }: TaskCardProps) {
   const [confirming, setConfirming] = useState(false);
 
   return (
-    <li>
-      <Link to={`/tasks/${task.id}`}>{task.title}</Link> - {task.status} (
-      {task.priority}){" "}
-      {confirming ? (
-        <span role="alert">
-          Delete this task?{" "}
-          <button type="button" onClick={() => onDelete(task.id)}>
-            Yes, delete
-          </button>{" "}
-          <button type="button" onClick={() => setConfirming(false)}>
-            Cancel
+    <li className="task-card">
+      <div className="task-card__info">
+        <Link to={`/tasks/${task.id}`}>{task.title}</Link>
+        <span className="badge">{task.status}</span>
+        <span className="badge">{task.priority} priority</span>
+      </div>
+
+      <div className="task-card__actions">
+        {confirming ? (
+          <>
+            <span role="alert">Delete this task?</span>
+            <button
+              type="button"
+              className="btn-danger"
+              onClick={() => onDelete(task.id)}
+            >
+              Yes, delete
+            </button>
+            <button
+              type="button"
+              className="btn-secondary"
+              onClick={() => setConfirming(false)}
+            >
+              Cancel
+            </button>
+          </>
+        ) : (
+          <button
+            type="button"
+            className="btn-danger"
+            onClick={() => setConfirming(true)}
+          >
+            Delete
           </button>
-        </span>
-      ) : (
-        <button type="button" onClick={() => setConfirming(true)}>
-          Delete
-        </button>
-      )}
+        )}
+      </div>
     </li>
   );
 }
